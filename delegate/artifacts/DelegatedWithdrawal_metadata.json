@@ -1,0 +1,124 @@
+{
+	"compiler": {
+		"version": "0.8.21+commit.d9974bed"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "_delegatorAddress",
+						"type": "address"
+					}
+				],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"inputs": [],
+				"name": "delegatorContract",
+				"outputs": [
+					{
+						"internalType": "contract Delegator",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "deposit",
+				"outputs": [],
+				"stateMutability": "payable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "getBalance",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "amount",
+						"type": "uint256"
+					}
+				],
+				"name": "initiateWithdrawal",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "amount",
+						"type": "uint256"
+					}
+				],
+				"name": "withdraw",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"mycontract.sol": "DelegatedWithdrawal"
+		},
+		"evmVersion": "shanghai",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"delegator.sol": {
+			"keccak256": "0x59fa7ed5c80cef0e006e53bf2e7ebd4296a10e971c727b3a6bfcb3a43b85808b",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://c0427b3623bc830b97a0abfabbf7d734564d086675808e80bf71aa18796f5ac9",
+				"dweb:/ipfs/QmagVtFZHFbpUzDfEyQX8hACingDJf3xqUAzRkzSFcYAVH"
+			]
+		},
+		"mycontract.sol": {
+			"keccak256": "0x167e4195557bcd175412ad4585394abe7be4e74cd744bb50429257ce4d28e0f1",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://c0488aee26abb529dd87eaab18e53aa6f7eeb18901b5ce7bc4644aab33765aef",
+				"dweb:/ipfs/QmWy7j7yfZYajaWL5NhqCiTNT5hA74hvoedNhsVpnuW1LV"
+			]
+		}
+	},
+	"version": 1
+}
